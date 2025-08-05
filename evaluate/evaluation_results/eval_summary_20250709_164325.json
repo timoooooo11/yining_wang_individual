@@ -1,0 +1,10 @@
+{
+    "F1 Score": 0.9655172413793104,
+    "Precision": 0.9472636815920398,
+    "Recall": 0.984488107549121,
+    "Accuracy": 0.9540850776502363,
+    "Mean Squared Error": 0.04591492234976367,
+    "Similarity Threshold": 0.55,
+    "Average Std of Groups": 0.02807149588768714,
+    "Average Range of Groups": 0.07703947606391477
+}

@@ -1,0 +1,31 @@
+# Model & Tokenization
+transformers>=4.36.0
+sentence-transformers>=2.2.2
+accelerate>=0.22.0
+datasets>=2.14.0
+tokenizers>=0.14.0
+
+# Evaluation
+scikit-learn>=1.3.0
+scipy>=1.11.1
+
+# Data Processing & Utilities
+pandas>=2.0.3
+numpy>=1.24.0
+tqdm>=4.66.1
+
+# Visualization
+matplotlib>=3.7.2
+
+# Embedding and Indexing
+faiss-cpu>=1.7.4
+
+# Local LLM Execution (llama.cpp wrapper)
+llama-cpp-python>=0.2.27
+ctransformers>=0.2.24
+
+# Web API or External Node Integration (if applicable)
+httpx>=0.24.1
+
+# General Utilities
+pyyaml>=6.0
